@@ -12,7 +12,7 @@
 |-------|------|
 | **Marca** | Nanogen |
 | **Producto** | **Pack de fibras capilares, fijador y cubre canas waterproof 15 gr** |
-| **Color exacto** | **06 · Castaño Claro** |
+| **Color exacto** | **Light Brown** · (ref. 06 Castaño Claro) |
 | **Precio pagado** | **57,02 €** (envío gratis) |
 | **Tienda** | **nanogen.net** (Magel Cosmetics SL) |
 | **Última compra** | **2 de agosto de 2026** |
